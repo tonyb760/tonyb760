@@ -39,7 +39,7 @@ I use hands-on labs and creative projects to sharpen how I enumerate, validate a
 <tr>
 <td width="50%" valign="top">
 
-### [HTB-Machines](https://github.com/0xTonyb/HTB-Machines)
+### [HTB-Machines](https://github.com/tonyb760/HTB-Machines)
 
 [![HTB Machines](https://img.shields.io/badge/Hack%20The%20Box-Writeups-9FEF00?style=flat-square&logo=hackthebox&logoColor=111827)](https://github.com/0xTonyb/HTB-Machines)
 [![Security](https://img.shields.io/badge/Focus-Methodology-2563EB?style=flat-square&logo=markdown&logoColor=white)](https://github.com/0xTonyb/HTB-Machines)
@@ -48,12 +48,12 @@ A curated knowledge base of retired-machine walkthroughs, no-spoiler reflections
 
 **Explore:** web exploitation · Active Directory · ADCS · privilege escalation · evidence-driven analysis
 
-➡️ [Browse the writeups](https://github.com/0xTonyb/HTB-Machines)
+➡️ [Browse the writeups](https://github.com/tonyb760/HTB-Machines)
 
 </td>
 <td width="50%" valign="top">
 
-### [WebVerse Pro](https://github.com/0xTonyb/WebVerse-Pro-)
+### [WebVerse Pro](https://github.com/tonyb760/WebVerse-Pro-)
 
 [![Build](https://img.shields.io/badge/Project-WebVerse%20Pro-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/0xTonyb/WebVerse-Pro-)
 [![Status](https://img.shields.io/badge/Status-Active%20Build-22C55E?style=flat-square&logo=rocket&logoColor=white)](https://github.com/0xTonyb/WebVerse-Pro-)
@@ -62,7 +62,7 @@ A project workspace for turning ideas into polished web experiences and continui
 
 **Explore:** product thinking · web craftsmanship · iterative building
 
-➡️ [Open the project](https://github.com/0xTonyb/WebVerse-Pro-)
+➡️ [Open the project](https://github.com/tonyb760/WebVerse-Pro-)
 
 </td>
 </tr>
