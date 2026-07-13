@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,38:0F172A,70:2563EB,100:9FEF00&text=tonyb760&fontColor=F8FAFC&fontSize=76&fontAlignY=38&desc=security%20research%20%E2%80%A2%20creative%20builds%20%E2%80%A2%20continuous%20learning&descSize=18&descAlignY=61&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,38:0F172A,70:2563EB,100:9FEF00&text=0xtonyb&fontColor=F8FAFC&fontSize=76&fontAlignY=38&desc=security%20research%20%E2%80%A2%20creative%20builds%20%E2%80%A2%20continuous%20learning&descSize=18&descAlignY=61&animation=fadeIn" width="100%" />
 
 <br>
 
@@ -21,7 +21,7 @@
 ## `whoami`
 
 ```text
-┌──(tonyb760㉿github)-[~]
+┌──(0xtonyb㉿github)-[~]
 └─$ cat profile.txt
 
 security-focused builder
@@ -39,30 +39,30 @@ I use hands-on labs and creative projects to sharpen how I enumerate, validate a
 <tr>
 <td width="50%" valign="top">
 
-### [HTB-Machines](https://github.com/tonyb760/HTB-Machines)
+### [HTB-Machines](https://github.com/0xtonyb/HTB-Machines)
 
-[![HTB Machines](https://img.shields.io/badge/Hack%20The%20Box-Writeups-9FEF00?style=flat-square&logo=hackthebox&logoColor=111827)](https://github.com/tonyb760/HTB-Machines)
-[![Security](https://img.shields.io/badge/Focus-Methodology-2563EB?style=flat-square&logo=markdown&logoColor=white)](https://github.com/tonyb760/HTB-Machines)
+[![HTB Machines](https://img.shields.io/badge/Hack%20The%20Box-Writeups-9FEF00?style=flat-square&logo=hackthebox&logoColor=111827)](https://github.com/0xtonyb/HTB-Machines)
+[![Security](https://img.shields.io/badge/Focus-Methodology-2563EB?style=flat-square&logo=markdown&logoColor=white)](https://github.com/0xtonyb/HTB-Machines)
 
 A curated knowledge base of retired-machine walkthroughs, no-spoiler reflections, visual reports, and defender-minded takeaways.
 
 **Explore:** web exploitation · Active Directory · ADCS · privilege escalation · evidence-driven analysis
 
-➡️ [Browse the writeups](https://github.com/tonyb760/HTB-Machines)
+➡️ [Browse the writeups](https://github.com/0xtonyb/HTB-Machines)
 
 </td>
 <td width="50%" valign="top">
 
-### [WebVerse Pro](https://github.com/tonyb760/WebVerse-Pro-)
+### [WebVerse Pro](https://github.com/0xtonyb/WebVerse-Pro-)
 
-[![Build](https://img.shields.io/badge/Project-WebVerse%20Pro-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/tonyb760/WebVerse-Pro-)
-[![Status](https://img.shields.io/badge/Status-Active%20Build-22C55E?style=flat-square&logo=rocket&logoColor=white)](https://github.com/tonyb760/WebVerse-Pro-)
+[![Build](https://img.shields.io/badge/Project-WebVerse%20Pro-7C3AED?style=flat-square&logo=github&logoColor=white)](https://github.com/0xtonyb/WebVerse-Pro-)
+[![Status](https://img.shields.io/badge/Status-Active%20Build-22C55E?style=flat-square&logo=rocket&logoColor=white)](https://github.com/0xtonyb/WebVerse-Pro-)
 
 A project workspace for turning ideas into polished web experiences and continuing the build journey in public.
 
 **Explore:** product thinking · web craftsmanship · iterative building
 
-➡️ [Open the project](https://github.com/tonyb760/WebVerse-Pro-)
+➡️ [Open the project](https://github.com/0xtonyb/WebVerse-Pro-)
 
 </td>
 </tr>
@@ -134,8 +134,8 @@ How could a defender detect or prevent the chain?
 
 ### Explore the work
 
-[![HTB Machines](https://img.shields.io/badge/Read-HTB--Machines-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=111827)](https://github.com/tonyb760/HTB-Machines)
-[![WebVerse Pro](https://img.shields.io/badge/Open-WebVerse%20Pro-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tonyb760/WebVerse-Pro-)
+[![HTB Machines](https://img.shields.io/badge/Read-HTB--Machines-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=111827)](https://github.com/0xtonyb/HTB-Machines)
+[![WebVerse Pro](https://img.shields.io/badge/Open-WebVerse%20Pro-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/0xtonyb/WebVerse-Pro-)
 
 <br>
 
