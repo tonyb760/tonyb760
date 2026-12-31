@@ -25,7 +25,7 @@ Nairobi, Kenya · UTC+3
 
 I lead red team assessments across three countries. My work spans enterprise identity, web applications and APIs. I also build AI assistants and study when they should pause for human approval.
 
-[Portfolio](https://tonyb760.github.io/) · [Professional profile](https://tonyb760.github.io/cv.html) · [Security Research Lab](https://tonyb760.github.io/ai-security.html) · [LinkedIn](https://www.linkedin.com/in/bhavesh-patel760/)
+[Portfolio](https://tonyb760.github.io/) · [Professional profile](https://tonyb760.github.io/cv.html) · [LinkedIn](https://www.linkedin.com/in/bhavesh-patel760/)
 
 ## Featured Projects
 
@@ -43,7 +43,6 @@ I designed and built a local-first assessment harness to help an operator review
 
 ## Research and fieldwork
 
-- [What does one approval cover?](https://tonyb760.github.io/ai-security.html#approval) — Explore four synthetic permission decisions and download the scenarios.
 - [Hybrid identity assessment](https://tonyb760.github.io/identity-assessment.html) — How I prioritised 500+ identity paths by shared control failures.
 - [Web and API assessment](https://tonyb760.github.io/application-assessment.html#api-retest-title) — Review a sanitised before-and-after retest.
 - [Research and engineering journal](https://tonyb760.github.io/research.html) · [RSS](https://tonyb760.github.io/feed.xml)
