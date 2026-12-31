@@ -20,27 +20,40 @@
 
 ## Bhavesh Manhar (0xTonyb)
 
-**Red Team Operator · Offensive Security Engineer · AI Security Researcher**
+**Red Team Operator · AI Security Researcher · Agentic AI Engineer**  
+Nairobi, Kenya · UTC+3
 
-I work across adversary emulation, enterprise identity security, web and API assessments, and AI-assisted security engineering. I designed, engineered and developed **BlackMagic**, a proprietary, locally operated research and engineering project focused on human accountability and evidence-driven assessments.
+I lead red team assessments across three countries. My work spans enterprise identity, web applications and APIs. I also build AI assistants and study when they should pause for human approval.
 
-[Professional portfolio](https://tonyb760.github.io/) · [Research publications](https://tonyb760.github.io/research.html) · [Security consulting](https://tonyb760.github.io/services.html) · [LinkedIn](https://www.linkedin.com/in/bhavesh-patel760/)
-
----
-
-## Engineering publication
-
-### BM-E001 — BlackMagic: Engineering for Human Accountability in AI-Assisted Security Assessments
-
-An independent engineering case study on architectural principles, evidence discipline, specialist AI analysis and responsible security automation. BlackMagic's implementation remains private; the publication discusses selected design principles rather than claiming universal enforcement, independent certification or production readiness.
-
-**[Read the publication](https://tonyb760.github.io/bm-e001.html)** · [Download illustrated PDF](https://tonyb760.github.io/assets/publications/BM-E001.pdf)
-
-Published 8 December 2026.
-
----
+[Portfolio](https://tonyb760.github.io/) · [Professional profile](https://tonyb760.github.io/cv.html) · [Security Research Lab](https://tonyb760.github.io/ai-security.html) · [LinkedIn](https://www.linkedin.com/in/bhavesh-patel760/)
 
 ## Featured Projects
+
+### [Igris](https://github.com/tonyb760/Igris) · Open-source Windows assistant
+
+I maintain and extend Igris, a voice-first assistant built on Open Ultron and OpenJarvis. My work includes desktop automation, model integration and reliability testing. In the v1.0.6 comparison, the same 18-task Windows workload took 58.39 seconds, down from 73.88.
+
+[Project showcase](https://tonyb760.github.io/igris.html) · [Watch the demo](https://github.com/tonyb760/Igris#demo) · [Read the benchmark and limitations](https://tonyb760.github.io/ig-e001.html)
+
+### [BlackMagic](https://tonyb760.github.io/blackmagic.html) · Independent security engineering
+
+I designed and built a local-first assessment harness to help an operator review AI suggestions, preserve evidence and decide which findings to report. The implementation is private. The public demo uses fictional assessment data.
+
+[Launch Lite Interactive Demo](https://tonyb760.github.io/blackmagic-operator-demo.html) · [Read BM-E001](https://tonyb760.github.io/bm-e001.html) · [Illustrated PDF](https://tonyb760.github.io/assets/publications/BM-E001.pdf)
+
+## Research and fieldwork
+
+- [What does one approval cover?](https://tonyb760.github.io/ai-security.html#approval) — Explore four synthetic permission decisions and download the scenarios.
+- [Hybrid identity assessment](https://tonyb760.github.io/identity-assessment.html) — How I prioritised 500+ identity paths by shared control failures.
+- [Web and API assessment](https://tonyb760.github.io/application-assessment.html#api-retest-title) — Review a sanitised before-and-after retest.
+- [Research and engineering journal](https://tonyb760.github.io/research.html) · [RSS](https://tonyb760.github.io/feed.xml)
+
+## Selected credentials
+
+CCSE · MCRTA · AD-RTS · CAPT · LRPA · ITIL Foundation · ISC2 CC · ZTCA  
+[Credentials and verification links](https://tonyb760.github.io/experience.html#earned) · [Security consulting](https://tonyb760.github.io/services.html)
+
+## Lab archives
 
 <table>
 <tr>
